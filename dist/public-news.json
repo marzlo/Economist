@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:23:08.565001+00:00",
+  "updated": "2026-12-07T23:51:11.869905+00:00",
   "topics": [
     {
       "id": "civic-songshan-airport",
@@ -537,13 +537,13 @@
         }
       ],
       "updated": "2026-12-07T08:23:08.565001+00:00",
-      "checkedAt": "2026-12-07T08:23:08.565001+00:00",
+      "checkedAt": "2026-12-07T23:51:11.869905+00:00",
       "keys": [
         "松山機場",
         "松機",
         "松山機場遷建"
       ],
-      "error": false
+      "error": true
     },
     "4446ca7b-5593-4f73-8513-8f6f3e78f2c6": {
       "items": [
@@ -668,8 +668,8 @@
           "description": ""
         }
       ],
-      "updated": "2026-12-07T08:23:08.565001+00:00",
-      "checkedAt": "2026-12-07T08:23:08.565001+00:00",
+      "updated": "2026-12-07T23:51:11.869905+00:00",
+      "checkedAt": "2026-12-07T23:51:11.869905+00:00",
       "keys": [
         "臺北都市更新",
         "都市更新",
@@ -679,6 +679,22 @@
     },
     "de668d5d-e7db-4828-a05c-37f8632400a4": {
       "items": [
+        {
+          "title": "走進校園推動永續教育 結合在地文化與AI開創新視野 - PeoPo 公民新聞",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WbkRPNVJXYktHR0tiVktNYjBhSy1lbndMYmhiQ0c0YW9hWVFLWVptRUlvUndCQm9RV3E1N2pBWnhKX2FpX0ZQZQ?oc=5",
+          "source": "PeoPo 公民新聞",
+          "published": "2026-12-07T11:00:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "跨部會攜手深耕環境教育 共創全民永續行動新篇章 - 環境部新聞專區",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ld2YtNGplTjdsb29zSzY0LUxXakJvMWhkZC1jcnhQaFJfb0U1WEN2RUNaQTdMcDdUbVpKNVZucG5UOWhqZkV1Rkphb05KVE1uYkljSDd5SGN6SllkQnN3aExtTTU?oc=5",
+          "source": "環境部新聞專區",
+          "published": "2026-12-07T09:14:19+00:00",
+          "type": "文章",
+          "description": ""
+        },
         {
           "title": "台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？ - 報導者The Reporter",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcGl6ZkF1VnZRLVdJelFhZE9FVE9aR2RqblF2bGRmVm5maWZKdnM3UGhwdDFpVXBsWWxXMkxzakx5cEc5bzF5eEZsVmZBbnBNY0QwV2FoSDlkYm5PVnkwNjU4aXpRYUlQN05GVFIwbWJ5THBTM0x1cVQ4enJfbUR0NzBYd2VPNHJHb3hiRjRR?oc=5",
@@ -728,14 +744,6 @@
           "description": ""
         },
         {
-          "title": "教育部全球資訊網 - 教育部全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMQkVETmxEVEVDVTVjajluVGRLU01Zb1BsNGlKWVRWLWJoSTQtQXowMHlsWlVqZm5yeFViX05JTmo5Qi1ZMlVlTkZ6UURaVVR0YXpMVTM5VkVkWVdIN2wydUVKaW5yQUVPeHBaS0tHRndhMURyTE9fVHgtaDl5M00?oc=5",
-          "source": "教育部全球資訊網",
-          "published": "2026-12-04T07:35:46+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
           "title": "「普特融合教育」下SEL是解方？老師：有助減少標籤化 但也需要家長參與 - 倡議家",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15alp5WDJJUkIwTkd3eUlJandReWpKcDhja3BlamJod1J1cWxQVGxkckdTX0F2M1VyTUloWnVMQktVTDg5ZkdIUm9xb2RKVHJTdVVCdlVWd2F5ZllVLWtn0gFkQVVfeXFMTWZWQnFma1gyVTlRdm5NT01BSXdrb2dsM3JzWHIzbjBvRHhyQ0tqMmtDaThoaS1vbHNtTGM1TFo3cnd4WDQ3YW1TMXhIZ0ZwZXRoMVdRZTlvRzhjbjl0MWJTVjVlLQ?oc=5",
           "source": "倡議家",
@@ -748,14 +756,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yOVoyTHRSLWhwdDA3a3YxZFRrWnNUVEY1MjVib2RSdDk1WUx3NTMtaGR5ejJfaEpKRUhlQ3FRV1I0d1ZiTHRGQ2VUVjRUR00xZi14eA?oc=5",
           "source": "翻轉教育",
           "published": "2026-12-02T11:26:08+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "教育部全球資訊網 - 教育部全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9feXp2TzdGVnBUWHY3ZlhqZzBTeG1xbDc3azJnTGVUaV81ZnRXX2t4V21FQVJKMjFvQ0hQeG8zWXQ2ZXZrY1lqSjJJLW9LRXhRMkpLeGdUYnh4bi11U0JXaUhYYUtDcThlV29sUUdKYkV5QlN4b2tWdUI0NkJVUHM?oc=5",
-          "source": "教育部全球資訊網",
-          "published": "2026-12-02T05:37:08+00:00",
           "type": "文章",
           "description": ""
         },
@@ -785,9 +785,9 @@
         },
         {
           "title": "轉知國立臺北教育大學文教法律研究所原住民文教法律數位學習碩士在職專班訂於115年12月14日辦理線上招生說明會，歡迎踴躍參加~-活動快訊 - 彰化縣政府",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNE9hZlozbVVPY0swaktCWV85SF9QSVBrQ19ZMzhrdWV1VElqb0w0bk1oWmZENmxJT0M1cTVGaktlX1U5dkNZQlhzaTNfR0tGR3J0ZTdVdXgyNFFEbkhuUW9ONWJaM1ZvVWNGRXM1eS1oZnEwTDVNSjVZazJjcjB2aTFOVTJQT21GVEZR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYXVGNmkzWDdfdTRQZnh4ZFZJaUM0dHp2eG9IV1haQU9aVXk5SUtRNS1qekRXQkszNWc5OXN0TnVGaHJuN2Jsc0F6V0FNWGpLWDFfekZrTkhHT2plZFJPYTI0WnVJUTlvc2VPdlNjRFB3cTJXajBtTkFSN0NJTjNqbzBnOWYxUQ?oc=5",
           "source": "彰化縣政府",
-          "published": "2026-11-30T08:46:06+00:00",
+          "published": "2026-11-30T08:22:20+00:00",
           "type": "文章",
           "description": ""
         },
@@ -800,8 +800,8 @@
           "description": ""
         }
       ],
-      "updated": "2026-12-07T08:23:08.565001+00:00",
-      "checkedAt": "2026-12-07T08:23:08.565001+00:00",
+      "updated": "2026-12-07T23:51:11.869905+00:00",
+      "checkedAt": "2026-12-07T23:51:11.869905+00:00",
       "keys": [
         "台北教育",
         "國中缺師率",
@@ -814,7 +814,7 @@
       "items": [
         {
           "title": "台學者點名國民黨 迴避兩岸議題恐失2028先機 兩岸關係臨攤牌年 - 堅料網",
-          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNcW5fUHZWYlY2MlM1S09SMzFYQzhMbjZObXdCeFk3Szk4bmZVLVpacjFNaFk1N3R5SElnalFsbU03bGlsM181VU9ONXNfc3YzbUZWTkgxNHh6bVYxNzU0NkFqbEdRMldoNmxLaUVjLU5ocy1hX21TUC1tTS1UZjVXMXZ2U08xVmU3cHEyVm03al9GSFJJQ0ptaGdhVU1raVhRWmNudDRCOWQ0QmhJbXlYVU15WlppdzZXQVI0bjNHb3dOZnJ3OXZOQU9EbmppNWpTSVJuVjJnMFYxc3g3b01WODE5Q05udU1VMkpOdDZ4ZVd4ZEhFbWctSVh1ZHJUMnd2Qzd3dTZVMXBMN3JhQVptNmJPdDc1Q19lVU1PWW5haDFWczRFRUMxZTlGZUlQbW9hS21fT094S3VlaGJ0S3ZRRjRTcld2Z0haRDJkd0lnZVV5MVZfczVTeGF6SlhLRzg1Z0hkV0p4WVRlcFBZYTh4NFQ1VFRGS2I0LWNvVnMyd1FyNDBVU1dfMGlNZGpMT0NfZ2U5TGxDN19LUXN4Qm9uRU5oRDVZaml3RER3Q1pWd2gtSU0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQem1JRzZjNDAwV2ZyRjV3cWtCVUJsVzBlcnhtRVJUT1VXQ3ZoRmI1anVHT3VEM1d6QUNqZHVuMFl2ZVJGeVdmTGJ3UkxDVG13QXJPY1hlWlNYdXl0TVktQmxQWjE4d3VaQkg0aWIwLVZOWnBTS0pSRUI2M1pDb3laSGtwNm5YaWtEX2xMRlN5NFBnSGN2Mmhxd25NRDV6bEdfdTlvTnlwc3lDSDJFU2gwTm5ZUGl4RWlCVG1kODdXa2RTMWFCYUJkd2owaFROektsblBkbzRTNmMyeGFSY2ZPOTROX1RLYjBhRXNkX0c0Y0lMSGZRWTlKQWhvb1NtenNSQ2JvMHFwN09JZThVcVFJWGw0VDRGcWhiZ2VIb2tEWGhxaGVEa1E0WF9PRTFBcmt4UmpPSjc2TU5kcWVMVTVQR0VYVDVrd09FV19nZUE0eGhfYVM3Z1Fod3BoLXU3bEVuUnUzSm1zYWZwOFhkT0NYakNFMHdIbGdsaXZKcURYR05LR0txY2J4NDNhSm9OM3B5Nm8zYmRfRUlDMk5wUUE2T2VmMjlqMnJvM2lDUnBlV21aWnVmZnNzSmM5UnZJTlQ1NXNKb0R2YzFVTXEwNkx6bjVzV1pid0QtdmQ4RmlGNmdTQUtvX1JYZVBKdHo?oc=5",
           "source": "堅料網",
           "published": "2026-12-02T07:29:00+00:00",
           "type": "文章",
@@ -909,8 +909,8 @@
           "description": ""
         }
       ],
-      "updated": "2026-12-07T08:23:08.565001+00:00",
-      "checkedAt": "2026-12-07T08:23:08.565001+00:00",
+      "updated": "2026-12-07T23:51:11.869905+00:00",
+      "checkedAt": "2026-12-07T23:51:11.869905+00:00",
       "keys": [
         "兩岸議題"
       ],
