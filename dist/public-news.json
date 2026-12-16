@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:35:53.728068+00:00",
+  "updated": "2026-12-16T11:46:52.009518+00:00",
   "topics": [
     {
       "id": "civic-songshan-airport",
@@ -416,10 +416,26 @@
     "civic-songshan-airport": {
       "items": [
         {
+          "title": "去松山機場不知道虧大了！「15項免費隱藏服務」很多人不知道，免費Wi-Fi充電/ 圖書館一次看 - 風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vUkRiN21lMEZjeElNNGdzdVp4akN6dmJPNjYzMko5Z2YyX0pDSTZpdG1ISXNFcGI3SnppNnd0M2FFQmlQcTluU0RuMjdjdU9x?oc=5",
+          "source": "風傳媒",
+          "published": "2026-12-16T08:17:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "松山機場商場發票爽中1000萬！ 台北7人中千萬清單曝 - TVBS新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WMXg3NzJ6WldTczZwMGpFSnBseVR5NGJFS2ZXckVNb0RlVjdLU2prbXR3eGl4X3N6QlNtdTlOQ2xydkI2RklRTUdrNWx6QQ?oc=5",
           "source": "TVBS新聞",
           "published": "2026-12-06T08:00:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "連任後續推松機遷建 蔣萬安喊話中央拋開黨派：為何不做？ - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtRVYwd0ttbXdpRVFFNHluajc1dFRPV2JiQ0xqNGlBYWFsM0tfZjZYaml2OVVZNkhZNDlTQ0lVcm44eE5ndWVQSHBGSHg2eWJFeXI3c2UyUUw?oc=5",
+          "source": "CMoney",
+          "published": "2026-11-30T08:25:13+00:00",
           "type": "文章",
           "description": ""
         },
@@ -440,14 +456,6 @@
           "description": ""
         },
         {
-          "title": "選後續推松機遷建、打造AI園區 蔣萬安喊話中央：時機成熟 為什麼不做？ - Newtalk新聞",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzekREYUVfTDJtUDN2OUVjbWNRbElYaU5FejdMVFducDR4SEdGZjhJMjR2ZzNZVFVNamhtWlZKMklZbDIwWnZkLVhIdEhYQXRaUi0zTVlvbERUT1k?oc=5",
-          "source": "Newtalk新聞",
-          "published": "2026-11-30T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
           "title": "連任成功真的要遷松山機場了？蔣萬安：為什麼不做…我會和中央溝通 - 三立新聞",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45MEhpVUZrWE8xQ1p1NlVfcFBUUzdDQ3NpeTQ1MHJ6Mld4YVl0TWhmRENIZnVZT0ZfdG1fd1BvcmNwZ0pFb1g2TNIBTEFVX3lxTE1DS0Rza01yZ0c3anU5dl94U1FTNmZ5MVgwcm5lREZudkpwUFBkZnNOTnBMWTBmVnU3Nk1QQmFac21sZlpjNXM3MFJVN00?oc=5",
           "source": "三立新聞",
@@ -459,6 +467,22 @@
           "title": "將續推松山機場遷移 打造台北AI園區？ 蔣萬安回應了 - 東森電視",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44Tmdmak9hSE9TWGl0LV9ZMTN0RjZscTJsbmE3Zm52a2dHb3ppdHR0S3dLZTFRZ1dSa1B3QXp1VnRCVTBLVUlaVlNYM3dlNThxN29iOTZoSkZidw?oc=5",
           "source": "東森電視",
+          "published": "2026-11-30T08:00:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "選後續推松機遷建、打造AI園區 蔣萬安喊話中央：時機成熟 為什麼不做？ - Newtalk新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzekREYUVfTDJtUDN2OUVjbWNRbElYaU5FejdMVFducDR4SEdGZjhJMjR2ZzNZVFVNamhtWlZKMklZbDIwWnZkLVhIdEhYQXRaUi0zTVlvbERUT1k?oc=5",
+          "source": "Newtalk新聞",
+          "published": "2026-11-30T08:00:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "連任首推松機遷建？蔣萬安反問：為何不做 盼中央拋開黨派思維 - TVBS新聞",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40YndHbDJZS080MGNDaHpaNG55LTJEWE04djFJc19YYjc2TEVrQ2dZQTg4WHNteWQ2T19QNFM3dWRnNV9uMXdLY0RpQ2xrM2YwU2Nj?oc=5",
+          "source": "TVBS新聞",
           "published": "2026-11-30T08:00:00+00:00",
           "type": "文章",
           "description": ""
@@ -510,34 +534,10 @@
           "published": "2026-11-17T08:00:00+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "蔣萬安松山機場遷建虛晃一招？先前大力推動，選舉公報竟隻字未提！ - 放言Fount Media",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54RjNxZGdkWXJ5TEV0dTBFOVNfbHFoczRTSlhOQXIyWWVObHBKNkpSa2dzcVM4YVpOeVR1TzBnNTZFMHNRTHNzak9lWWJaUVBHWVE?oc=5",
-          "source": "放言Fount Media",
-          "published": "2026-11-16T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "自由開講》蔣萬安對輝達與松機的3個謊言 - 自由評論網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5UWpfNzZsb01tMy1XLW44OTN4SW5zMDMxZHNFU0tJRVVjMmxFN29PQ3FyZG5MZ1VZeTFILVJmWnpIekpIdG9sTXY5WlNNTE80eWI5SEhjTjhkYmRScnVVWFF30gFnQVVfeXFMTUxlSnVaaC1VaFB2UlJEc2FXM295RmFSTWNBbTlTV1E0b0xJS21aZlllUkktSnY0Zi02T3hkVlRTZDNndkZBOGpab0pCYm5ERjFKeGNHQVZKT0VqWTgzeG1VR3p4SlhhYw?oc=5",
-          "source": "自由評論網",
-          "published": "2026-11-06T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "松機搬遷4區房價有戲？　專家調侃：家祭無忘告乃翁 - ETtoday房產雲",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JYUQ5Sm9yZkNsTkZIbDJfMHdWNTNqSF9fdjdjSVAzZkljOEJjR3hXQnJpQ1lmcFpaRjM2UG9PZVA1Y21BM2RGYWN0Qk83TmvSAU5BVV95cUxNS1F6a0xOekxIdWc5OUJpb2xDYjRXaU91dHlYbGFnZ2ZBQXNDVkRlYkNqR202OUkxQWxjM2t4aE9VYTJ2UEVJdF9fdWpwSmc?oc=5",
-          "source": "ETtoday房產雲",
-          "published": "2026-11-04T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-15T19:35:53.728068+00:00",
-      "checkedAt": "2026-12-15T19:35:53.728068+00:00",
+      "updated": "2026-12-16T11:46:52.009518+00:00",
+      "checkedAt": "2026-12-16T11:46:52.009518+00:00",
       "keys": [
         "松山機場",
         "松機",
@@ -548,10 +548,42 @@
     "4446ca7b-5593-4f73-8513-8f6f3e78f2c6": {
       "items": [
         {
+          "title": "從都市更新到永續治理 政大不動產研究中心匯聚產官學界 共探容積獎勵制度下一步 - NCCU MAIL",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvby1SYmZWcDFOYThxaDFNZlFZRUk5VEJLWUFIN01GLVd6czNrdEhUZmszSGF0VXpocFVtTEhjcHJ0ajVlZUFEMTJGYlo1VXpGZ1c5VW5nSWt4XzRPaFBrNTRaR0FhUkhBSmFpVw?oc=5",
+          "source": "NCCU MAIL",
+          "published": "2026-12-16T08:02:56+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "岑浩輝: 都市更新複雜且長遠 需全社會共同推動 - TDM",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbm02RUNQb2Ezdnp5ZGh3N1I3X3pjalpUYnI3QjdKUmxRdW1XVm1EUmgyaUY3aThab3NGV205enM2bG1pRUVnZ1VtQzNPWXB6R3RGSG1vc3djR1ZqU09wNGRFbHZXUWxJLVpaS2VzdXJUQmNRSUI1YmFYWjhLcV9HdkJXU3hHNW1rSUFtcU1UaUt1Vmw4LURRWGdxdGFVWU5LeThB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcy1lUnotRUJxSU5hOVhCMWVPUXVjbzllajdkR3lpYTFHenhUOTFkRDF3M09hSFlJQlB4ZTBibmZMcnk3a2l2U2pkR1JVdUJFNWJlRmg0bkgwTlVEXzR0SVlqX3FNT2k4ZWxlY2RnZXh0bnp2NXdZNU9QSzRraEZaZ0ZEVVRSTVZtQlBFQ1BpUzdiM09DNkR5LQ?oc=5",
           "source": "TDM",
-          "published": "2026-12-15T01:52:19+00:00",
+          "published": "2026-12-15T16:26:51+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "【加速推進都市更新】學者倡利用無人機等科技助樓宇普查 - TDM",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Wk9OVTROMUE4Nld5ckhXUmJNeVRGdGVaYTlfOFZfU0x6NElMVlhyd3pGc1N4czZTeko1RmVLenRvZzJxZWszM2Roa3hXOHl3bGFsaVMyemRmdXA3VTR2eFEtd2liM24zamxxbC1vVU5jQzBTOUhoblVkN2k5d2M?oc=5",
+          "source": "TDM",
+          "published": "2026-12-15T13:21:23+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "岑浩輝: 都市更新複雜且長遠 需全社會共同推動 - TDM",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3NLNEowMFUwMUtrRlYzLXl4WGJsREVJRzYtVlNNdUVPU2pnLXRGeUs5R3FPTGJTN1Q4TVd1MHM5MDYwbG45ZXNvSFFlX2Y0ZnVxWW5hT3BoNDNzVWJ2Z19BOF8yWUNPbGdRLVJydjRxOFlPMllQMGlQVlNlMTdnV1FfWjNYV0tiUzhueC16dGQ?oc=5",
+          "source": "TDM",
+          "published": "2026-12-15T08:17:39+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "【加速推進都市更新】學者倡利用無人機等科技助樓宇普查 - TDM",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYkNtOEJpTXFjSllSZ1l6VkNGamJtRXZQWjhXU2dnM253NFpvOWhQOUR6WXBzQjRVNlppOWZXYWFkV1VlS3djM01VTGhfWG9BRnBDSU1DaHVESWl4ZXZLZ2lnOHJ4UC15UzYwLTE0VzQwR1lhZEhsdGpqUmVPU3pLaA?oc=5",
+          "source": "TDM",
+          "published": "2026-12-15T04:00:09+00:00",
           "type": "文章",
           "description": ""
         },
@@ -634,42 +666,10 @@
           "published": "2026-12-06T12:05:54+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "【專欄】法官對於都市更新訴訟的部分見解 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPZmxGMUhCNVcybVJLXzF5MjhmLVg1VTZ1VHFoSXRuTXRjNlhLS1dvXzItWm1vcDZHYmRfTmlPUGpieXZjYThEcGhtU2liY0x4X0o3djh4R19QenZLZzZ0a2tuZWFOdkFrQU94a3k0MlhxNENxN3hVTjVaQ0dLYVJMaHc3bzNUNWpMRU5oUS1SU2VXV3YwWmtGaTJfS2tIRjhHelRDTjl1cEdBNkxUOWRINGhkc3RObmlfQmh0S3ROOTJEUnhRdVNWajU5eTBPSmhwYmJXRTc4NFNLdHdCVHZBSU9rS2lVWHBxTGZJYWlIT1d4VWREb3FpcjF3NW41Sm5ocWh2eUFLX1dwMUVvRUJHVEcySV84R0RnN21nT3JfSWY?oc=5",
-          "source": "Yahoo新聞",
-          "published": "2026-12-06T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "岑浩辉: 都市更新复杂且长远 需全社会共同推动 - 澳門廣播電視股份有限公司",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkJXclJTRzg0dzE0dVpxSXAxQ1FUcDZSOHltTUFSSzlneC1USlZsS08zQ0NjRnUtZGUwbWJCaHhUUlRRRlEydUJXblFPX3VzQXFMZlFiYXlPMXdDdUJvSC1PVk9kNE52Um9kNW5lU0F6R3E0aGQ0UUpZRlRNR2tqaGp1Q2tFaUJXQTFxeTlxWjNCQV9udmtyZEVpV0FfSnRY?oc=5",
-          "source": "澳門廣播電視股份有限公司",
-          "published": "2026-12-04T07:03:10+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "軌道、口岸與都市更新：澳門城市發展的工務新藍圖 - 新華澳報",
-          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOTnk4dzRTSHJIdGt3WVQyNUlFdlpjamlrcUtmWUp5a3J6WjNabHM1MEdlRGh5TkJRdXVRaWh5N0VrTFVXNEh3NFVzbGI4ZW9ONTlYcGZZYXhBclJvSWtMLUxQNlhwVnphVmttU1V6X2NpcU1vdWNrR0lqZkZIeXk1U2lzMFVjVHlMeHI2WVhBbVpRUERXVnl1bDhybEhEN1c3OGlFaXUzZGFDcVhaUUZoVUVvWmdxMWMyN3loU0hJUlZkbDQyZUw2TXc2X1MzOTBxb0pjVTVuS29LOUJtQVA5LXFUMXN4Sy1tNDJscDN2YkprUzU0LTAxZ2tKYUtqbWFjT3Uxbkd0MC1icnVUaFR4dnFWQS1nTWhEbXJoNlRERnlKUHdlU3N5eFhtZ3ByUk95NFM5X2lWSHZzOTNoUWROODhsM1VId19hOFJJb1dtR0tsc05X?oc=5",
-          "source": "新華澳報",
-          "published": "2026-11-30T18:38:12+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "從都市更新到海外建築，探索建築設計的多元可能—陳逸軒建築師 - Rti 中央廣播電臺",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wX3QzSDVkbkFSRHJLYVd6Um94b3o1NkpsWk1uZnFmVjI3Nk83UjllUUI5X25MNnAtaGdyMUhXN1ppSXc0Tk1DbzZ4UXJ4ZkhielpqZFhDdUwxb0xoeWNFSw?oc=5",
-          "source": "Rti 中央廣播電臺",
-          "published": "2026-11-30T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-15T19:35:53.728068+00:00",
-      "checkedAt": "2026-12-15T19:35:53.728068+00:00",
+      "updated": "2026-12-16T11:46:52.009518+00:00",
+      "checkedAt": "2026-12-16T11:46:52.009518+00:00",
       "keys": [
         "臺北都市更新",
         "都市更新",
@@ -679,6 +679,30 @@
     },
     "de668d5d-e7db-4828-a05c-37f8632400a4": {
       "items": [
+        {
+          "title": "陳亭妃新市府團隊林志政出任台南教育局長| 地方 - 中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFeFg5ek05ZFByVXBtYy1BSzM3cGRRbkFocWllaS1QNDFYT3UwN01ITnFXVk9Ya1VzajdoN3pOOUc3bHJRbExhWnlNR3dVQ1JDSGpLWFlOWVJLRTIxTDhV?oc=5",
+          "source": "中央社 CNA",
+          "published": "2026-12-16T06:03:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "南市新教育局長林志政首重溝通：推教師離線權 校園危機3分鐘支援 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iWEtlZ3ZkTVJXdThaYzZvVzR1TFZFOWE4d2RWMWlzSHRjX1Rxdm5ndVZmQ21pbGtnc1YwN3IyWkxENEgxZjhvMmctWFJqSHg30gFWQVVfeXFMTmpfbEdPWFE5d1hJUEVXT1Z6RGFQWG5YQnJpdlpvMlBNeXJTeEdYaGpxNXQ3LWRZRks1YlpCa01OTWJMSmJLMzBZdnZfendJX3RzZDdwY2c?oc=5",
+          "source": "UDN",
+          "published": "2026-12-16T03:51:16+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "曾因16蹲爆紅 台南市教育局長由億載國小前校長林志政出任 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hTnhvWGNLOFNLcXloRndnUFpUVGJCVVo5djUxUUpWVnVKTGpqUjQ5ZEtuTVhKZWx1d1NXRjlRSEl0U1FfZ0lGVjFLUVB4LVQ2bkxF0gFYQVVfeXFMTlNQVTRSSi1QM3RENUpLbm91TEpqczFXUE93Y2FKVWZaenpzQ0VYWlZBVTJvTzVFUmFkV1V6alY1VGVGWE5peXd4Y29iejFhaFBCQW5JVzlPYg?oc=5",
+          "source": "UDN",
+          "published": "2026-12-16T03:29:58+00:00",
+          "type": "文章",
+          "description": ""
+        },
         {
           "title": "技職教育接軌產業新趨勢！全國高中職實習主管聚焦AI應用與綠色轉型 - 104職場力",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84VmtzS2k3Mk9OSHNtdUZMYm94X044RDhOTWtTU3NCWm1LSUhacGpraVRLNHBaeFQzN1diWGhBSHByQ0xYMXVHVlg0LXg3RDgtUGpfN3BjTnF1OWVr?oc=5",
@@ -712,10 +736,18 @@
           "description": ""
         },
         {
-          "title": "2026教育極星獎頒獎 教育部盼深化AI教育與教學創新 - 國立教育廣播電台",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHNEYnJXLU9lTUZlS0pOT3pvcHdZT0RSNXNERF9uQVZqVm44YjBRYkFZREZUYUlwMWZua2FTUWhSVmdhZDBEb19jQUgtbm8yVXJXNTFyYXYzME9tdnBRUWlkeXdZalJzZmdUNVJR?oc=5",
-          "source": "國立教育廣播電台",
-          "published": "2026-12-12T09:24:14+00:00",
+          "title": "李家同／台灣的數學教育值得檢討| 名家縱論| 評論 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rTXJ6YXowdE1BZnJ4ZFNqTXlRaHRLRkZBck9Hbk83aHUwamV4TUZnNmZhTENDdmxRclByQmRvTm8xaXhhWjNrdThhTFo1OWJRc0NF?oc=5",
+          "source": "UDN",
+          "published": "2026-12-12T16:00:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "2026 年度教育大事回顧：管教兩難、教師留才、AI Agent 與 SEL，8 大焦點一次看！ - 翻轉教育",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04QjlRd2dTOE1WSm9BUmNXQ3lfUlVETVZLZ1pzV3BNb0FHNm4ycVhhMjBWd3BtVEZQbDdGSm1LT3N6bDdZeUV6Zjc4NG1xNmNTZDQzNEtHbGVVcjA?oc=5",
+          "source": "翻轉教育",
+          "published": "2026-12-11T09:37:00+00:00",
           "type": "文章",
           "description": ""
         },
@@ -744,22 +776,6 @@
           "description": ""
         },
         {
-          "title": "跨越體制的教育共鳴 沈宥廷與四健會的相會同行 - 農傳媒",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wODBGdkc3blNJRlNESE9SakQzbDJMMHNYMlVfWEhpSFpsRWVhR0tPQXRzdmNGS1FQelRmZGNGamZsTnk4LUdJRzRDakhNdG5PbXc1RnFB?oc=5",
-          "source": "農傳媒",
-          "published": "2026-12-10T03:40:23+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "中華資訊與科技教育學會「iceet數位學習與教育科技國際研討會」及「2027全國創意與智慧科技競賽暨AI協作挑戰賽」 - NTNU",
-          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOU3RGbVBtSk9iU1RrZ3h3R3Z4SEphNG9CS1Rla1p2ckp6c3JxNGR6ZU9TQXlCa2lGQ3NfTElYbzN2Y2pZNHF4RHRnSWJCdmkzbnNndnp5WXp6MWlDN1VTVzJRSVRWUi1HRDZwZEV0alpIM0VVck4teFk1ekg2aTRGSXZJOW4yLTR0Wm92UTZYV0VXdUtkSjFpMlNwd0pLUTJneFVxaTJXZWVDb2w3ZTB4Z0FlaElzSzM4dFpRZEx5OWUwczRVRkEyZUthSGY2Y21QVnUtVDBkOVlBVUJQUmtaZ3VvdGNuanlJSHRIa1pWWlpSVXF3OEtxeWZwaWpkOEtnNlpUdXRvNjV4bTZNREhTOXpubXRKNFcwdU0zdkJYRFRYQ1pNZC1peWozZk84bF9ETzkxY2otOGI?oc=5",
-          "source": "NTNU",
-          "published": "2026-12-09T22:50:28+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
           "title": "半年7師離世 藍委杯葛預算案要求道歉 教育部長：多數暴力 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOMmlzMHB2WVVuTWVUcTBDLWFacTc5T05hMjh1X3BzUU1ScXJKLUxNMWZLMHNrR3RYTnIwaTRrYllwZGtVemxQVS1GYjFmU2tJanBSSHJQbmpwSEpKTERzT1hXc0NZclNBWmlVdktWNE9oV1ZvZmVsekNWOUlNUlB0bGhDYkNraURERlhUenJjUE8tdmoxRkxZeWpod05ZLUs4eVpRMmVSMmJLLXZETU9za0E0c3RPRmZsdHdieXJWbk9ETWw3d00xcjlRSDBzU0lLX05qNUl5SkRxNXA5UHdYaWw3cWc0aGNVQzVld19MWC1UY3gxZ3NUOHFFRTJKRmxRVFhaSGJ2RjVweklIdzJJQXVmaFdJanJWVHNNSWJreHFaTUVqdkRoQWF0VVdFZTZGRDNrSGVRdEtSWVdFWlA3dmhQRk9OYlhOemRLeUhQTUJESzZwMkRpLU1GWXRpTkhkTV9ydjh2S2RzZTNxM2VVS1VMRWYxU19XSGFPajQ0ekQ5M2s?oc=5",
           "source": "Yahoo新聞",
@@ -782,26 +798,10 @@
           "published": "2026-12-08T12:07:24+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "永續不能只存在報告書裡！企業如何透過「教育共創」把ESG帶進教室？ - 倡議家",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBNDhmZER3dGU3NTVOZ2NTemdick5JaE43b284bUVIeWMxMDNsSktIMy1PT1AtVzQ1dUhxcjZWSGZxaVc0X1AtbHpXVzEwdVZGWUk2VGVUYk9BN1poNzdZ0gFkQVVfeXFMTmRPcUx4Z2ZtMkJwanE2OFZpTktUM29BQl9jUnNQZGxZYV94RERzNk11VXU2Y3RDZWlNVmZleTU0M0JxQy1DTmVtSndfOVRzM3pjM1NsTTA3bk8yOWZCRnMwSmtFUw?oc=5",
-          "source": "倡議家",
-          "published": "2026-12-07T21:21:06+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "走進校園推動永續教育 結合在地文化與AI開創新視野 - PeoPo 公民新聞",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WbkRPNVJXYktHR0tiVktNYjBhSy1lbndMYmhiQ0c0YW9hWVFLWVptRUlvUndCQm9RV3E1N2pBWnhKX2FpX0ZQZQ?oc=5",
-          "source": "PeoPo 公民新聞",
-          "published": "2026-12-07T11:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-15T19:35:53.728068+00:00",
-      "checkedAt": "2026-12-15T19:35:53.728068+00:00",
+      "updated": "2026-12-16T11:46:52.009518+00:00",
+      "checkedAt": "2026-12-16T11:46:52.009518+00:00",
       "keys": [
         "台北教育",
         "國中缺師率",
@@ -812,6 +812,14 @@
     },
     "10e1956d-d351-43b5-921b-7232e06c4237": {
       "items": [
+        {
+          "title": "沒有意外也沒有大禮包 雙城論壇迴避兩岸議題 簽兩項合作備忘錄 - 蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MN2s0N0xnUkFCZ25WUFhYUGc4eDc4YUI3cnJsN0pwTElhS0tqVEVMTGZwekY1eTVDS1BzTVduZFdOYlBxQW1Idl82WDRPT01zUGc?oc=5",
+          "source": "蕃新聞",
+          "published": "2026-12-16T08:00:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
         {
           "title": "記者編輯部| 【梅花社論】決戰2028 突破民進黨兩岸議題認知戰 - 梅花新聞網",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yVjZwdkhhTzVzTzJ4c0RnazU1V3Nsdm9oV2hlTWplN0t4M29hOW9DUTFjbzIzbzhwY1J3MHdyTlp1NXJaZVluRnlXQkxQcFQ1WEVjU0FETzQ?oc=5",
@@ -909,8 +917,8 @@
           "description": ""
         }
       ],
-      "updated": "2026-12-15T19:35:53.728068+00:00",
-      "checkedAt": "2026-12-15T19:35:53.728068+00:00",
+      "updated": "2026-12-16T11:46:52.009518+00:00",
+      "checkedAt": "2026-12-16T11:46:52.009518+00:00",
       "keys": [
         "兩岸議題"
       ],
