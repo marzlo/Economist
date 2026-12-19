@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:19:21.780132+00:00",
+  "updated": "2026-12-19T15:29:16.971472+00:00",
   "topics": [
     {
       "id": "civic-songshan-airport",
@@ -416,6 +416,14 @@
     "civic-songshan-airport": {
       "items": [
         {
+          "title": "喊遷松機卻沒和中央溝通 蔣萬安赴行政院會 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yclFnWDJaTWppVklRV3hjb2ZfMzdMTTdvODNhcjlJOGFrdXZGTzg4eWdhbEtBdGMzRk1DMTFLMzczOHZMUWc5Y19uWTJncUZyT0M2YQ?oc=5",
+          "source": "三立新聞",
+          "published": "2026-12-19T06:42:26+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "去松山機場不知道虧大了！「15項免費隱藏服務」很多人不知道，免費Wi-Fi充電/ 圖書館一次看 - 風傳媒",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vUkRiN21lMEZjeElNNGdzdVp4akN6dmJPNjYzMko5Z2YyX0pDSTZpdG1ISXNFcGI3SnppNnd0M2FFQmlQcTluU0RuMjdjdU9x?oc=5",
           "source": "風傳媒",
@@ -526,18 +534,10 @@
           "published": "2026-11-19T08:00:00+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "松機遷建不見了 蔣萬安回應扯沈伯洋！黃暐瀚：到底算不算連任政見 - 鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IdUE1SDA3VzJ0RXY0aHh2REoxZ3BHczlDLUJZZWoyM1drMEU1VVFPdXR3MnFwYWJZMzdPd29UUFI4SlU0NktvN3pSa1hMMVN4LW5JQTVZM1Q5OWs?oc=5",
-          "source": "鏡週刊Mirror Media",
-          "published": "2026-11-17T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-19T05:19:21.780132+00:00",
-      "checkedAt": "2026-12-19T05:19:21.780132+00:00",
+      "updated": "2026-12-19T15:29:16.971472+00:00",
+      "checkedAt": "2026-12-19T15:29:16.971472+00:00",
       "keys": [
         "松山機場",
         "松機",
@@ -588,14 +588,6 @@
           "description": ""
         },
         {
-          "title": "新北都市更新相關報導 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RaHJSbVJYX1V4SjJMaXc3QTEwdS04YlVUS3FVcmZvc3BPY2JOZWp1TXdmT0hnTkJmTG5CMWpHOGlRdHhVdGk5bA?oc=5",
-          "source": "三立新聞",
-          "published": "2026-12-16T16:17:43+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
           "title": "信紘科:公告本公司簽訂「台塑大樓都市更新新建工程」機電統包工程合約 - 鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DeEt6b2tKck9wR1IyYnZjUGMwekljWU9qNG1nNFg5WnRCQ29nMjhzdWh3WFAzS0x5TWNwb3Q1aGpfUGJSdWlFOGlyajBzeWc?oc=5",
           "source": "鉅亨網",
@@ -612,18 +604,18 @@
           "description": ""
         },
         {
-          "title": "【加速推進都市更新】學者倡利用無人機等科技助樓宇普查 - TDM",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYkNtOEJpTXFjSllSZ1l6VkNGamJtRXZQWjhXU2dnM253NFpvOWhQOUR6WXBzQjRVNlppOWZXYWFkV1VlS3djM01VTGhfWG9BRnBDSU1DaHVESWl4ZXZLZ2lnOHJ4UC15UzYwLTE0VzQwR1lhZEhsdGpqUmVPU3pLaA?oc=5",
-          "source": "TDM",
-          "published": "2026-12-15T04:00:09+00:00",
+          "title": "新北都市更新相關報導 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RaHJSbVJYX1V4SjJMaXc3QTEwdS04YlVUS3FVcmZvc3BPY2JOZWp1TXdmT0hnTkJmTG5CMWpHOGlRdHhVdGk5bA?oc=5",
+          "source": "三立新聞",
+          "published": "2026-12-16T03:41:00+00:00",
           "type": "文章",
           "description": ""
         },
         {
-          "title": "【加速推進都市更新】學者倡利用無人機等科技助樓宇普查 - 澳門廣播電視股份有限公司",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BdzJPMUFvMVljV0ZEMTVBOTRsckp2bU9NZTcyelpzaUgwXzJTTWswVS1DNGxBNTFTd0tzY2lfa1E1dlRSanBpS2daTnE0MG90RV9qdFJhdElsQ2ItamIxTlBfZ0puOGRWTzFucFZWSGd6dw?oc=5",
-          "source": "澳門廣播電視股份有限公司",
-          "published": "2026-12-15T00:19:50+00:00",
+          "title": "【加速推進都市更新】學者倡利用無人機等科技助樓宇普查 - TDM",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XRnREdlNJd2djWHNFbTZzcTZPNUZGeTR6ekY3SnVMX0p2Z3Z0Zk5YbjVNQXY0OHlKc19yOFJSRC04MThzWkJaRFRNOTJzb2tZWkhROFpTNkk?oc=5",
+          "source": "TDM",
+          "published": "2026-12-14T23:58:56+00:00",
           "type": "文章",
           "description": ""
         },
@@ -666,10 +658,18 @@
           "published": "2026-12-11T08:06:50+00:00",
           "type": "文章",
           "description": ""
+        },
+        {
+          "title": "新潤:本公司董事會通過以都市更新或市地重劃或投標模式整合開發土地 - 鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ITGlWbXpkdVowWmNVaktwR2g2a1czd3ZDNWI4b01FTklmRWlmbzBiSHNNWERYb3lsR3FCdzRxRDVxZUF1NkVWamt5UDNEWms?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-08T08:00:00+00:00",
+          "type": "文章",
+          "description": ""
         }
       ],
-      "updated": "2026-12-19T05:19:21.780132+00:00",
-      "checkedAt": "2026-12-19T05:19:21.780132+00:00",
+      "updated": "2026-12-19T15:29:16.971472+00:00",
+      "checkedAt": "2026-12-19T15:29:16.971472+00:00",
       "keys": [
         "臺北都市更新",
         "都市更新",
@@ -684,6 +684,14 @@
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HV3k3eHk0YkdNa1RRMkRmOWlHWDFBSnBRS05COFkxa3M3YWh1NWxJMVR2UDJRbHFCem45S3owX0szVUljUlJQQmVLOElwdzBB0gFWQVVfeXFMTnJ2X29kZWxZSG01VkdtUkktMmxXQ2FDQ2dtbTdlZ0FZOUVQZmNadDRRaVNfaERaOHNaVjAyaHpfMGw2QXQxd1ZUNDc2OU5XUVhhSXBOS3c?oc=5",
           "source": "UDN",
           "published": "2026-12-19T02:34:53+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "18 國華語教育學者齊聚成大 95 週年校慶 領航全球華語教學新願景 - 國立成功大學 National Cheng Kung University",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRc0todlpJZVhYTVVEZzc1VDJBRFhzZUNLMkc2N2RuR3V1dmdCeGwtMFVwbzdtNVh6NHY4UDgxNVdIa21XVmNHTllhc1UwQXdkRk1XUU9MQnVwLUxvOWxLN25rZDlRRDVXbjM4R2tTNA?oc=5",
+          "source": "國立成功大學 National Cheng Kung University",
+          "published": "2026-12-18T08:22:25+00:00",
           "type": "文章",
           "description": ""
         },
@@ -744,14 +752,6 @@
           "description": ""
         },
         {
-          "title": "國防部說明116年國軍教育召集訓練政策 共同維護國家整體安全 - 軍事新聞通訊社",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXpqbnE2d1NiU1BzUFpRRUUtSWVsMFJPdkhPb2hocHNDenNlcGpUZUdmV01qalpDb2s1UnlLeE5xSzhmOVhycWl1T0xscHR4UTVDX0xURG42dWpHbDN4ZzZJZHVuYlRTSS1aNE5VQl9IamFXaDc5bkd0WDF6dzNwRFVlc21nNWc?oc=5",
-          "source": "軍事新聞通訊社",
-          "published": "2026-12-15T08:56:43+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
           "title": "回歸教評會 教育部指「校事會議」將退場 - UDN",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85VTFoTlBKTFRTYlNtdEdRa3ptak9odG1CUlhPdTJMOXJkV2pubnhqT3czRXEycm5zRFZHWl9BbzhMRVVyVVlQWGV4bWI1aGFW0gFWQVVfeXFMTXBXSC12dzd3OXdSODAzNXp3U0NaSzFPRWlkY3BDZV9LQVBfRDBHSnllNlpOM01yVktKN09QTE1zVjY1UHEzX2pvbWx6c1NzaXJINl9UN0E?oc=5",
           "source": "UDN",
@@ -800,8 +800,8 @@
           "description": ""
         }
       ],
-      "updated": "2026-12-19T05:19:21.780132+00:00",
-      "checkedAt": "2026-12-19T05:19:21.780132+00:00",
+      "updated": "2026-12-19T15:29:16.971472+00:00",
+      "checkedAt": "2026-12-19T15:29:16.971472+00:00",
       "keys": [
         "台北教育",
         "國中缺師率",
@@ -899,34 +899,10 @@
           "published": "2026-10-14T07:00:00+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "習近平9/23訪美二會川普 陸委會研判兩岸議題仍各說各話 - 公視新聞",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZWEozUEw0QkpYN01kX0wxbnhIcjByRFAyR0g5TTJ3b2JGX2JzTVFxUnNhdnUwVnJ0emRtSU96ak9QRHdQR2pjTk9ZUlp6NXM?oc=5",
-          "source": "公視新聞",
-          "published": "2026-09-21T07:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "習近平9/23訪美二會川普陸委會研判兩岸議題仍各說各話｜20260921 公視晚間新聞｜ 公視新聞PNN - 公視新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4NVBwekQwX09zSDdZUE5Yc3Y5Y2lUb3o4eTl1S1dZak9pb0pUUXh6TjRVWlhXVHg5THdSeU80d2Y4NkQ4M1pLMUc5QQ?oc=5",
-          "source": "公視新聞",
-          "published": "2026-09-21T07:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "20260921 公視晚間新聞 完整版（無網路版權內容除外）｜習近平9/23訪美二會川普 陸委會研判兩岸議題仍各說各話 - 公視新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94enNSVVFJei1JQ2hDcmR2c3RyZ2puTHFoV1JpT1RlRHFubEhMTVphT0FwREUyMGdOOFFpSHpHZG5mZEVFTG5lNFp1bw?oc=5",
-          "source": "公視新聞",
-          "published": "2026-09-21T07:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-19T05:19:21.780132+00:00",
-      "checkedAt": "2026-12-19T05:19:21.780132+00:00",
+      "updated": "2026-12-19T15:29:16.971472+00:00",
+      "checkedAt": "2026-12-19T15:29:16.971472+00:00",
       "keys": [
         "兩岸議題"
       ],
