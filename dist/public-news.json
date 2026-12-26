@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:59:54.297473+00:00",
+  "updated": "2026-12-26T16:27:48.118283+00:00",
   "topics": [
     {
       "id": "civic-songshan-airport",
@@ -416,6 +416,14 @@
     "civic-songshan-airport": {
       "items": [
         {
+          "title": "蔣萬安提遷移松機 交通部：需就國家角度整體評估 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXBOREdaMzkxSzl6TEZWMWZYQ19sZWNBWXVXSXBtVFNWMVl1Wk9sQmhkR0c5c1JfUC1YYWxBa3FfdU11NVJRM09Fd1JpRHM0c3c0WjZfU2YzZUZXTWEwWllpSC1vYkRQOHdVZHM4STItN1FHTDdlV3UweGhkenh1R9IBX0FVX3lxTE5VeEtGTzVuT3paejlLNnBjZ0txQUhTNlE4REJXR0dTWFkyVVVzelZDaXpVbWVsdkMtYnd5RTBTTGpaS09XYV96azVDZWhabXhQZGI2UmhGdXZJV0pIbG80?oc=5",
+          "source": "經濟日報",
+          "published": "2026-12-25T19:52:11+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "松山機場商場發票爽中1000萬！ 台北7人中千萬清單曝 - TVBS新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WMXg3NzJ6WldTczZwMGpFSnBseVR5NGJFS2ZXckVNb0RlVjdLU2prbXR3eGl4X3N6QlNtdTlOQ2xydkI2RklRTUdrNWx6QQ?oc=5",
           "source": "TVBS新聞",
@@ -526,18 +534,10 @@
           "published": "2026-11-27T08:00:00+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "自由開講》政見未列松機反扯對手 學歷爭議竟「照舊貼上」 - 自由評論網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wOVZoTjliSzZmVEgyR1ZqNGh4OU93QkdXVGVrTWVpdWFGUkZIVjVJYWp2UUhmOG1sRThGZWJDTXE4MDgxRGNyT25ibnozLTIxQ1BVa1NjcjN0Z05fUlBGbUdB0gFnQVVfeXFMTTlDWjY1U28yYjVnTnFSX2lFTG5rR3hVak1xUl85YXd1b0dZc19lcmVWNVN4NVZRYTVOaWhfRkt2VlhZSWJPREtMbHpMZXd2QTZjNlc4LTQxX0lyRGZqZF9obmtta0ZCcw?oc=5",
-          "source": "自由評論網",
-          "published": "2026-11-19T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-26T05:59:54.297473+00:00",
-      "checkedAt": "2026-12-26T05:59:54.297473+00:00",
+      "updated": "2026-12-26T16:27:48.118283+00:00",
+      "checkedAt": "2026-12-26T16:27:48.118283+00:00",
       "keys": [
         "松山機場",
         "松機",
@@ -548,10 +548,26 @@
     "4446ca7b-5593-4f73-8513-8f6f3e78f2c6": {
       "items": [
         {
+          "title": "臺北市防災型都市更新細部計畫案』獎勵案件之超過基準容積2倍上限審議原則 - vocus.cc",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zUU55ZUNCRm5oZ2FlMnBQZ2dVRUdoQnMzZ196djRLc19XQnZMQjBDaURpT0VNa29ONDNUWFljYmZCS0xFWDhNaEdZekFrQVJPODZaUE9lZHJ5QjBFV2fSAWNBVV95cUxPR19LUUx1Rkp6bEQ5UVQwSzN0MFJ6NFQ4TERvd1NQc3pVU2x3MWc1aXMzSlpKWTdGUGZqamNueDJVeHFvejFzVXdNUlF3cnh0ekdpakZ5dVJjS0FGQkQwWlBqcm8?oc=5",
+          "source": "vocus.cc",
+          "published": "2026-12-26T07:51:30+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "高雄大學論壇聚焦「社會住宅」與都市更新 中央地方專家共議住宅治理新方向 - 蕃新聞",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3S1RoN0haYU1RZzBsekRnSGNnRkxlc0JYS1FtQnd0TGdaVDRKemV1ekRXaDRNMmJ4LWtNVjZqOUZhSmFRMzROQU5KQVJoNW9RdFE?oc=5",
           "source": "蕃新聞",
           "published": "2026-12-24T03:04:46+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "臺灣港務公司首件自辦都市更新案完成簽約預計125年底前完工啟用 - 中華新聞雲／中華日報",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aZVBWVVBvODBDZ0hMNFlMSU9DR01Ec2tOU3Q0TzhVRENlWlRDTWJhenp3ckhCV0UxbVRvZzRvVW92d2tBSUxGTDR5TFFUVW9SckE?oc=5",
+          "source": "中華新聞雲／中華日報",
+          "published": "2026-12-24T00:04:00+00:00",
           "type": "文章",
           "description": ""
         },
@@ -567,7 +583,7 @@
           "title": "基隆市七堵區一德新村都市更新事業簽約 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFFRdmtlTk5id3lDNUxKa0xSa1gyVlBNcEstLTlmZFAtYkRGbWVJbXVvWndMMVlkamZyNDZlMUpBWkVHTFJnQ3Q1LXRuYVdZSmFOU2FQSHFXY2U3NWd3emdoSEYtcXctN1hmWjdzSU91TFNMbHFmVzBUd25uYzBOX1NnTXFPbmU1VGdTT0pPT0dnZVZtOVBJOFN4NVNJUkl3aTFSbk14NkJMbXE1NHc1eC1lT1JSWmZCX1JIZzY5NExJTEdfdTdGOWVFUmNWLUM3bjd5c1VKV2ZGYlZFLVpYeGtZWVN4eEtpeXczWE5ITG1QYl85MVJfV3NMRXpEZ0ExWXBkZk1kZkx3RExxWVBlbU9HLWI1V1Y2U3NpQlkxX3c?oc=5",
           "source": "Yahoo新聞",
-          "published": "2026-12-23T07:24:22+00:00",
+          "published": "2026-12-23T07:14:18+00:00",
           "type": "文章",
           "description": ""
         },
@@ -620,6 +636,14 @@
           "description": ""
         },
         {
+          "title": "新店榮工廠都市更新案單元2拆除啟動 侯友宜市長邀市民見證水岸生活圈成形 - 蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MOHdYMXhjZFN1R09QaW5TdHo3VFVjbmxvZFpUa0RxN05waFRoUE1vZjlZR2J3M0F3cC1TemliZ1J5V3hRVkNXRGd0eXFQYUR3U3c?oc=5",
+          "source": "蕃新聞",
+          "published": "2026-12-17T06:51:21+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "信紘科:公告本公司簽訂「台塑大樓都市更新新建工程」機電統包工程合約 - 鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DeEt6b2tKck9wR1IyYnZjUGMwekljWU9qNG1nNFg5WnRCQ29nMjhzdWh3WFAzS0x5TWNwb3Q1aGpfUGJSdWlFOGlyajBzeWc?oc=5",
           "source": "鉅亨網",
@@ -642,34 +666,10 @@
           "published": "2026-12-13T08:00:00+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "出席建築師節慶祝大會 卓揆：攜手建築界推動都市更新及危老重建 提升居住安全與品質 - 行政院",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTjFLTU1fN1dpMERWZXZWTVZ0RGN5dHNmUkloTVJrS09MMnZ0bXJDWGN1X3B1WXRPekRnZ3U0YnE4em1CbzNsYmE4STIzbzB2RDVrWi1qM25HcUNPMVluRnhYYzFMbi1kU1hLTmR0UVcxR0ZWcnI1U0pOTnJYT0hRNjYyRmtmaG8?oc=5",
-          "source": "行政院",
-          "published": "2026-12-12T08:15:02+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "卓揆：攜手建築界推都市更新 提升居住安全與品質 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQazdoRU5Yc29wSGY3RlVBcDZhajhHbmpiRDkxTEdwc3dWLWRxMEUwQjdnQkJxdG5BZmxpT1BDX3FHVmNVX25aRUZQZVBFMzFtLXM2Q0k0b1VuN3JxRWtxdzFfZEd4Rjh6dUljR1FlYS1RNUxJNXlkZGZ6MERONmlaWDJJcDRTbFU3V0R1THFyQ3pxdm5FMFZXa0xNRVV1cDlsWVlQRUs5dFhBRnk2d1o3aG01N1doczdhdzlVT0xMYnNDU2ZZMlZ0ZEdDb3NrcjNoelU4Qi1BZVhIQlVoN0lqdFFjWXk1ZGkybnQ3WnpQcjFVY3lsRUlkMUNlcGk0N2pHSnB0S2NMRmdtRFNhc3dHRHAyNE96TnByR3piUjk2NlhaN0dWRWZGT1JkeGJKRS1yRDZWMjN2XzlJRE5POXVBVk9LOVpEUzBPTUhmaW5mOWRrdw?oc=5",
-          "source": "Yahoo新聞",
-          "published": "2026-12-12T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "【出席建築師節慶祝大會】卓揆：推動都市更新 提升居住品質 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNZFNsTjRqOHNJR01KYUN2bHFWQ3pkUU9KLTczMWYxR0RRNjZfWklaU0JmejU3RC13TVdSWWMzdHkwTlhXQng1R044QU9MTGpINE9jRi1iOUF4Rzd1Um96SFBsUlBGWmVoTnRJeFVFN2p1ZjRiWkhCVFpmV29peUZvOUZaTl9VWFBHOE9MT3JxbjB5bXROYlh4VGxZLTdVa3pkd2Rab2tpejhmbkN0RUxpM2JFUFNwRGt4UGRVb2NXQ1hmdWpmSlBLNzRRQXlUdE8wdU5ROGlfcm9seHE2akdYam9HTTBKWmV5VkdYellqTG9hSFBWM1lVcEhuQ3c4WnJCQ3BwSDVTSFlXOTY1akNxbUk0M3FNMUdLajBmMF80eTdTNDZzZlFvSVluLVpCblBpVXpWVmozU3ZPZVZldmdEbTQzTTdCQ1VZWE5weDJvN1ducFFDNDZHT04ybUpqYXdCdDl6UWxWd0lrZFplWm9ydm5OODdHLUU?oc=5",
-          "source": "Yahoo新聞",
-          "published": "2026-12-12T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-26T05:59:54.297473+00:00",
-      "checkedAt": "2026-12-26T05:59:54.297473+00:00",
+      "updated": "2026-12-26T16:27:48.118283+00:00",
+      "checkedAt": "2026-12-26T16:27:48.118283+00:00",
       "keys": [
         "臺北都市更新",
         "都市更新",
@@ -681,16 +681,16 @@
       "items": [
         {
           "title": "從情緒教育走向師生共好！中市SEL成果發表 攜手9所種子學校打造幸福校園 - 臺中市政府全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hT09QWk03X0U3TWxhazVHRS1SOXU0MV9nblBBZTdFR0FVTGQ5OXU5UzdaYWpUWUQwTldGVzVhVXlCNk5icnFfdW5uZXRBTVdLMjItVXNVOTRaazZLNTFr?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IT01aalZfRjFFckE5Wkcxc2Y5UVJTaU5wb1ZpajR5YUgtRFpNNU9aamphVjc0S3A2LU81MmJRUTBXeTFWVjl6WVRmNFVKWE5hWGc?oc=5",
           "source": "臺中市政府全球資訊網",
           "published": "2026-12-24T04:06:15+00:00",
           "type": "文章",
           "description": ""
         },
         {
-          "title": "國中長期代理教師2年增39% 教育部擬提前教甄、逐校列管師資缺額 - UDN",
+          "title": "國中長期代理教師2年增39% 教育部擬提前教甄、逐校列管師資缺額 - udn",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90bzhkYlVSNDBkYmQ0TUFtMmRCXzQyOEN5NHNhUEhUZ2w1alhwclprVmg1b0RJZTBvWE5uN0hVOVNxS1ljY3VsUzhFZzMtQVJB0gFWQVVfeXFMT1VoWTQ2Wlh4TzBWVlhDeVE4VkF5UzUzaEZGWVFQNldRYlBWMVhINzN1dEtXaFVQZlZ4aE1Td1ZOYktGWV9fTGMwdE1wY21KWjh0VDF5MlE?oc=5",
-          "source": "UDN",
+          "source": "udn",
           "published": "2026-12-23T02:27:30+00:00",
           "type": "文章",
           "description": ""
@@ -712,25 +712,17 @@
           "description": ""
         },
         {
-          "title": "教育部全球資訊網 - 教育部全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWxrQVhzTFRhQTRwUk9aX3ZDeTN4TjlCbUZPVEVtLUd0WEJJbUZab1ZyTVlyQmFnNUM2MXB2NThZUFRtbTlpYnNpSktYZXBIc1FhekdPT29aQUZGdzZvcGV5c1ZuRGMzdE8tR0s2dnlEekVDWW9YUFR6bk0tMGZEMmtFOHF2aDJHczduT3lKeGVxOHlpUFlkWnZwZw?oc=5",
-          "source": "教育部全球資訊網",
-          "published": "2026-12-21T08:06:34+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
           "title": "市府新聞稿-實驗教育，讓學生發聲！臺北市第三屆實驗教育研討會展現學習多元樣貌 - 臺北市政府全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXV5THByYkFad29ockxyQ2piTV9OdThZREs3OTdnOTVaX1V2RjhMWU1TbUV4d2xJMEF4RU81Tk1tOVd5WmJuem5fVHROOEJqMnpqWEV1ekdKT2dOVGp4X0M1T0Jhbl9TVWhtNnJTWnZZa2d4dnlvWGpjQkk5cTYtYlRkLXA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmV3dm1Gc20yMVNWRVZ3ZGROV2FnUlh5NDV6X1Q4RW5hYWx1VzBGZE9CMzJlcTI1OXl2N3ZRTVBlcWhLSHpGNHJQaDJ5NVJVbnNadmktbXpQaVBuY3JjVFBRYkN3aDFrVGxNZzNnREllV25GdFVRbWxER2haYlBUUmFVZGVmV240THZ6VW1mTDJFRDZscHVSMk16cWFoamUx?oc=5",
           "source": "臺北市政府全球資訊網",
-          "published": "2026-12-19T11:43:59+00:00",
+          "published": "2026-12-19T07:03:13+00:00",
           "type": "文章",
           "description": ""
         },
         {
-          "title": "「AI局長」接北市教育局 張明文：責任重大、戒慎恐懼 - UDN",
+          "title": "「AI局長」接北市教育局 張明文：責任重大、戒慎恐懼 - udn",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HV3k3eHk0YkdNa1RRMkRmOWlHWDFBSnBRS05COFkxa3M3YWh1NWxJMVR2UDJRbHFCem45S3owX0szVUljUlJQQmVLOElwdzBB0gFWQVVfeXFMTnJ2X29kZWxZSG01VkdtUkktMmxXQ2FDQ2dtbTdlZ0FZOUVQZmNadDRRaVNfaERaOHNaVjAyaHpfMGw2QXQxd1ZUNDc2OU5XUVhhSXBOS3c?oc=5",
-          "source": "UDN",
+          "source": "udn",
           "published": "2026-12-19T02:34:53+00:00",
           "type": "文章",
           "description": ""
@@ -744,6 +736,14 @@
           "description": ""
         },
         {
+          "title": "教育部全球資訊網 - 教育部全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12dVpmVG1yQldpSUVXZ1VTeWc2REhkNEt1R2ZGRGY1dDFTQXhLeFVpeGt5ZnBXTGEzQkRiSnBVaVMwLTAtcVYwQ3lEODdXMDZTZk1YOGtsOTJfUTcxckh1MFh0OEduMExHcU94RUQ2d3pveVpMbGFEV2thaEVhV0E?oc=5",
+          "source": "教育部全球資訊網",
+          "published": "2026-12-18T08:22:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "開放報名｜永續開箱：青年視角下的環境教育新提案-活動資訊 - 環境部新聞專區",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pOFNndS1tSnNoNGg0RnNHMVhkdE8yYkFaT2ZuNkxucEtfc1BReWcwQllTMkpkZWF2TFJHQXROU01aQmRfUWVCVzRmdTdITXFfcnI3VjJ2Y29aM2NOYkFJbWJKblY?oc=5",
           "source": "環境部新聞專區",
@@ -752,9 +752,9 @@
           "description": ""
         },
         {
-          "title": "曾因16蹲爆紅 台南市教育局長由億載國小前校長林志政出任 - UDN",
+          "title": "曾因16蹲爆紅 台南市教育局長由億載國小前校長林志政出任 - udn",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hTnhvWGNLOFNLcXloRndnUFpUVGJCVVo5djUxUUpWVnVKTGpqUjQ5ZEtuTVhKZWx1d1NXRjlRSEl0U1FfZ0lGVjFLUVB4LVQ2bkxF0gFYQVVfeXFMTlNQVTRSSi1QM3RENUpLbm91TEpqczFXUE93Y2FKVWZaenpzQ0VYWlZBVTJvTzVFUmFkV1V6alY1VGVGWE5peXd4Y29iejFhaFBCQW5JVzlPYg?oc=5",
-          "source": "UDN",
+          "source": "udn",
           "published": "2026-12-16T08:00:00+00:00",
           "type": "文章",
           "description": ""
@@ -800,8 +800,8 @@
           "description": ""
         }
       ],
-      "updated": "2026-12-26T05:59:54.297473+00:00",
-      "checkedAt": "2026-12-26T05:59:54.297473+00:00",
+      "updated": "2026-12-26T16:27:48.118283+00:00",
+      "checkedAt": "2026-12-26T16:27:48.118283+00:00",
       "keys": [
         "台北教育",
         "國中缺師率",
@@ -907,18 +907,10 @@
           "published": "2026-10-22T07:00:00+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "【梅花評論】一杯咖啡的兩岸議題：從瑞幸咖啡登台看市場競爭與投資審查的界線 - 梅花新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YcWdwVFVrZ0VSQURfbzF4MnFrUUttODBybG1reTlqOWFfWkZERU03X3ZWZ0RBOXQtWHpycEpnX3Z3NUw2SUtaSk5DUlVSaGw5eFNvZGtIUEQ?oc=5",
-          "source": "梅花新聞網",
-          "published": "2026-10-14T07:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-26T05:59:54.297473+00:00",
-      "checkedAt": "2026-12-26T05:59:54.297473+00:00",
+      "updated": "2026-12-26T16:27:48.118283+00:00",
+      "checkedAt": "2026-12-26T16:27:48.118283+00:00",
       "keys": [
         "兩岸議題"
       ],
