@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:50:58.150147+00:00",
+  "updated": "2026-12-29T07:15:27.721055+00:00",
   "topics": [
     {
       "id": "civic-songshan-airport",
@@ -416,6 +416,14 @@
     "civic-songshan-airport": {
       "items": [
         {
+          "title": "蔣萬安提遷移松機 交通部：需就國家角度整體評估 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXBOREdaMzkxSzl6TEZWMWZYQ19sZWNBWXVXSXBtVFNWMVl1Wk9sQmhkR0c5c1JfUC1YYWxBa3FfdU11NVJRM09Fd1JpRHM0c3c0WjZfU2YzZUZXTWEwWllpSC1vYkRQOHdVZHM4STItN1FHTDdlV3UweGhkenh1R9IBX0FVX3lxTE5VeEtGTzVuT3paejlLNnBjZ0txQUhTNlE4REJXR0dTWFkyVVVzelZDaXpVbWVsdkMtYnd5RTBTTGpaS09XYV96azVDZWhabXhQZGI2UmhGdXZJV0pIbG80?oc=5",
+          "source": "經濟日報",
+          "published": "2026-12-25T19:52:11+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "去松山機場不知道虧大了！「15項免費隱藏服務」很多人不知道，免費Wi-Fi充電/ 圖書館一次看 - 風傳媒",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vUkRiN21lMEZjeElNNGdzdVp4akN6dmJPNjYzMko5Z2YyX0pDSTZpdG1ISXNFcGI3SnppNnd0M2FFQmlQcTluU0RuMjdjdU9x?oc=5",
           "source": "風傳媒",
@@ -526,18 +534,10 @@
           "published": "2026-11-30T08:00:00+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "連任成功將推松機遷移？　蔣萬安：為何不做？我會和中央溝通 - ETtoday新聞雲",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WNjZiWkNLclJNbGd0Vk5tVHQ2TFo3NERTeHNqcm9wdElYQktYc0JhZ3RLaGY5bHhxdWoxZzhIRld4dkMyWG1Ld3hvVHd1N1VFUWZsNVh2SlR1UlEwbmfSAUtBVV95cUxNUHZBc09ndEQ0Nzc1alJvZTNFSjgzc3BPN3oxUkZQQk1EMmhxbzNXLWRUOU81RkdONHRBWnZsMU5LUFc0Tno1ck5MZTg?oc=5",
-          "source": "ETtoday新聞雲",
-          "published": "2026-11-30T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-28T20:50:58.150147+00:00",
-      "checkedAt": "2026-12-28T20:50:58.150147+00:00",
+      "updated": "2026-12-29T07:15:27.721055+00:00",
+      "checkedAt": "2026-12-29T07:15:27.721055+00:00",
       "keys": [
         "松山機場",
         "松機",
@@ -547,6 +547,30 @@
     },
     "4446ca7b-5593-4f73-8513-8f6f3e78f2c6": {
       "items": [
+        {
+          "title": "為什麼有些都市更新案，整合了十年還是無法動工？ - vocus",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RUmhERVBOVDg2RlRTaGdzazctR242eE8zUzRMVW1xWEY5MmUwZ1ZoVWpSTnNvT0FrRDIxR3JpTjNCMU1iMDVQeDR4bXc4U2Rjbm5PbU5JQmdmbnZIZ0HSAWNBVV95cUxQdkc2bHNNMzhIMWVoSmxZQmJranVwT0U2bFcxMGJNdG9IR1NtVzl6NFJ4bldmX0wyY21GTTYza0lUeGJZVlZNMUJ0OHRlcXJkc0lEYjRvNEs1eE1nZlFSZmlHNlU?oc=5",
+          "source": "vocus",
+          "published": "2026-12-28T23:31:37+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "都市更新真正的整合，不是追求簽約率，而是建立信任！ - vocus",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5COUZuYnAwS2o5TzltSmkzZDhtSXZqVjRVdFoxTjNkckgyd0F3ejI3cFFuWVAwTGJENUtfekJSMzN1VjlTRGhlT3R5TnJPQm9td3RZUEtMNmZObmgxQlHSAWNBVV95cUxNZEpWUXRGeTRfYS1sbUc5WHl4Ni1HOHRpdlBpWHBJZGdvdGRSNGhVeUV4dHhUVUxqamRsTkxyUFdOTWhHT01QTkZMUUxFd2xZdVByMGhpa2hxWVBhTjFPLWZsbFk?oc=5",
+          "source": "vocus",
+          "published": "2026-12-28T23:28:32+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "合庫金:代子公司合作金庫商業銀行公告董事會決議通過增加「寶通大樓都市更新案」營造工程預算 - 鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xN3lOR2NmMWZYVGpfdGplS0g3LWQ1bllUVXJUVVc0ZFA2Q3Y0UkVtRHVzaklxSkgxS1FhTWwyWVpjRF9EMEM4cHMwT1Q0bFk?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-28T11:23:48+00:00",
+          "type": "文章",
+          "description": ""
+        },
         {
           "title": "更新地區面積躍升　桃園都市更新版圖擴大4倍！軌道建設推動TOD發展 - 好房網News",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVSkpDZzA2eE00b0hGdVhJQkdOcWdEMHBhTFNaVkFLakVYS1NwZ1paWm9WZ1lJVmxiWkk1UjdORGdfRTl6WFJFMERwZnVfUk1DX0U2TVhrc1hmNjNGOXY2ZFVOcnZKVldlaUpJ0gFwQVVfeXFMT2dxbGtXRTlkQmRTbXI3QUZkUE9RVlhzY0FoZWhVV3RpdlExUlo5eHIwcDI1c29NSUdLS1paZHd3X3RJQ3hRM0ZhZXppQ0tNSndXSW01dDJZVTlmaDN1UmdIR3hJRG5UbV8tdGFkX1lNaw?oc=5",
@@ -560,6 +584,14 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tZEVDclFlYk1wQjlFazBKVUNfZFR3WllTSGYxb0pPWnVBamZ2N3FtekpfT05WeW80NFZYT2hPcUFrdFFkS05mZF9vT1hob3hXWTkwa3c0blNQZjQtQjAwX3FoczRaNzl1OFR30gFwQVVfeXFMUFV4enVudHpIMWRxNEplUVpzVURrMGpzbWR1LWxkVjlXazhNWXo1QjQ2cEszNlA2bmVRMWlyQkgxT1JJZmc0TGFvLV9qTlFlNjJQbzhsZmF1Vk5VeUl3NUhXWUdkRzhMSkZJWHpiN1pkZw?oc=5",
           "source": "好房網News",
           "published": "2026-12-28T01:12:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "討論牆 | 桃園都市更新版圖擴大4倍 配合軌道建設推動TOD發展更新地區增至1,070公頃 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wTTRNN0pSMUhyMTJGMHphNkdPMVpsbmxkY3R0QlU2a1owOERQTHNSSEdueFlLdHgtYk5BdS11Xy1xZENUamNFSm12ZmhuQ2FEUVdBS0ZCc3U1SnozNEdTMG5WTkM?oc=5",
+          "source": "LINE TODAY",
+          "published": "2026-12-27T21:35:40+00:00",
           "type": "文章",
           "description": ""
         },
@@ -612,6 +644,14 @@
           "description": ""
         },
         {
+          "title": "立軒:公告本公司擬參與台北市大同區都市更新開發案 - 鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxYTdMVjJVeVotdm5Wb0xaZS1TeDZIV3NIMFpSa1pjOERNZ2o0aUh6M05YY3B5MWkxR3ZGcTFQSXFibTgyclVXZjMtbm1hTUU?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-23T10:41:25+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "基隆七堵一德新村都市更新案 正式簽約 - 大紀元",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwNk9zTVk5WE4tWnVYUGt0eEtXRmNtSk1yWG56dE13cnJ3YXRiRHA3eDcwVXZIVm1aRUN0MGEtdzFFMVd2M1VPTmo4UXNfei1JR2xBOUs4aFNLblBpOTVqSjlB0gFnQVVfeXFMTWZmVFZfVXdDMDhUcVFqdm1HbTVGb3JaM1JQMnF4TE1qdUh1d1Frb0VnRjZUM2RtWXJyLU1EMWw5cGZSYnlnVFBlN0NRcFZSMXp4ZXkyN3Jyam5zY3o3QWs1YTVHZ3B2VQ?oc=5",
           "source": "大紀元",
@@ -626,56 +666,16 @@
           "published": "2026-12-23T07:24:22+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "國城與高興昌攜手投入72億元 與高市政府簽署捷運R17A6街廓都市更新 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41R0NuaExCUHNYLUoySGVxRU9xdTJGRkFhdGlHYWdHczh6aVhUenBad2t1NWVCMHlfT3lxSEVwZS16WE9jQU00YXoyOEVDRUow0gFWQVVfeXFMTzZGb2VoLUhEMXFSTnd1UzZUZkdvNmhnQlBDVVc4N2tSTWNxNUFhX0NpSGlkbkZRRlFuZWNBSnk1RFNFWW9EYlRxVFlVbTNCaVpXVG4zSHc?oc=5",
-          "source": "UDN",
-          "published": "2026-12-21T09:19:24+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "#陳逸軒建築師事務所 都市更新 集合住宅 海外建築 - Rti 中央廣播電臺",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qdkdlZVlzZ1IyVFVyUWxCV2Z0R3ppamo0OS1wREFvaWIyVDJtdG9VWjlpaWZQQVpWVVhMOXd1S1RaaGI2QkVhSlNfNUszSEhrZkxlbGdwTXdVNnlUYWpfT2Uwam5Qb2tnNndwU0lDWDNLZWxkSjdYM2ZB?oc=5",
-          "source": "Rti 中央廣播電臺",
-          "published": "2026-12-20T17:48:15+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "〈房產〉華固與正大集團再合作 新店都市更新開發案估總銷550億元 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YaFhqYkhkUmxfY2loOExDTnVCWEJHUkxmWFFTOWltamx6aHBsWVhwUDROQnFXN0dlN0ZDaVJBZ2QwdzZocDJPTnlvdXM2cG8?oc=5",
-          "source": "鉅亨網",
-          "published": "2026-12-17T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "新店榮工廠都市更新案單元2拆除 迎向水岸複合生活圈及第二運動中心 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOLTJtSGY2dng4VDl1eWVEako2UDRKODVTM0Z4SHhUWDk2WlpiSTV6NDJGaWdnQzg2b0lVa0YyTVNNTW1JaTBTcmFPOG1SSnVqRjV2U2hFQnM0bmQzbkdZV2RKTFVBcXZEaWZ2Z3YxUWdLSm5mZGxBUFVyME1XakV3WUxaSUlNa1lIQW1LWWh2UmE1YzA2UUI1R3NWWURkSEI1WHo4cDFUMEVVRjFFeVZYVHFWeFZoUWRGOUVWU0ZBWTdHX3lZczFZczNETG1aMC0yWlAtdmNVRzR5V241SVFPV0pVLVhFdkxWMWZ1Mzdlb2NHb29UclJTN2hjUHE0REFFYkU2dzBJZTg5a1VKRVlqdEJ6YlZXbUNFcS1fN05IR0VROUI2SDdCcDUza0V3QW1xYl9fTG1td0pPbzVzTnYzWkFFVXpBQVR5Q0NrNXJ4Rm1IVE1IMkdWY0pmN0RucmR6b09lVDBhZFpwSDNfRE9FODhoX1cxRjc5cFhUYzIwR29NblBrT1ZWYTFiQ05BYWEtdXR2ekJLRTIzMkRwanMzNi1LS0FOb1BaZUk0SzZDd3h6TmFZcnNkYVUybk5WZw?oc=5",
-          "source": "Yahoo新聞",
-          "published": "2026-12-17T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "新店榮工廠都市更新案單元2拆除啟動 侯友宜市長邀市民見證水岸生活圈成形 - 蕃新聞",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MOHdYMXhjZFN1R09QaW5TdHo3VFVjbmxvZFpUa0RxN05waFRoUE1vZjlZR2J3M0F3cC1TemliZ1J5V3hRVkNXRGd0eXFQYUR3U3c?oc=5",
-          "source": "蕃新聞",
-          "published": "2026-12-17T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-28T06:45:43.872882+00:00",
-      "checkedAt": "2026-12-28T20:50:58.150147+00:00",
+      "updated": "2026-12-29T07:15:27.721055+00:00",
+      "checkedAt": "2026-12-29T07:15:27.721055+00:00",
       "keys": [
         "臺北都市更新",
         "都市更新",
         "中繼宅"
       ],
-      "error": true
+      "error": false
     },
     "de668d5d-e7db-4828-a05c-37f8632400a4": {
       "items": [
@@ -700,6 +700,14 @@
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90bzhkYlVSNDBkYmQ0TUFtMmRCXzQyOEN5NHNhUEhUZ2w1alhwclprVmg1b0RJZTBvWE5uN0hVOVNxS1ljY3VsUzhFZzMtQVJB0gFWQVVfeXFMT1VoWTQ2Wlh4TzBWVlhDeVE4VkF5UzUzaEZGWVFQNldRYlBWMVhINzN1dEtXaFVQZlZ4aE1Td1ZOYktGWV9fTGMwdE1wY21KWjh0VDF5MlE?oc=5",
           "source": "UDN",
           "published": "2026-12-23T02:27:30+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "2027 教育趨勢 10 大關鍵字：老師該先看懂什麼？ - 翻轉教育",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54SVVHMEp1MXZIUDh2LW5CZjVOLVJxSHI4cjJCMExsTEl5SEdiNDd3cjY3SzI2aTBjNGRCLUpSS1RFWHp5RTlEVWlfWGp1Qm5YTlNaSE5oelBiLW8?oc=5",
+          "source": "翻轉教育",
+          "published": "2026-12-22T20:42:11+00:00",
           "type": "文章",
           "description": ""
         },
@@ -752,9 +760,9 @@
           "description": ""
         },
         {
-          "title": "教育部拍板校事會議退場 3大共識先推動、1個月內完成 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80ZnUxcVh1VzU2REtRZUZ0dEIzRjJTelFnT29lWWQ2QjRfVmVHZmoxeThuYnRic3hJT2xJOU5Zc0dSUkdJTE9XRzI3MjVsRUJS0gFWQVVfeXFMUDFDaG90NHhKcVRQbTZVODlZWUpmOFZ5aXQ3T0dhMV9KWXpzZWJYQWo1OVBNRUVEdGVFWHlqb2lqRURUcmM1dkNOSER5YWJwX0pGd2FxR2c?oc=5",
-          "source": "UDN",
+          "title": "校事會議擬退場 教育部開諮詢會討論配套 - 公視新聞",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CWm85Rk55THpHMEpROU05MU1GX0NKM0ZxVGhqeEZnMl9JMlRwbTJWdXNuLVdYQW1GOGF2TzUzQVV6bktiRVp0OGUtQ2FhTlE?oc=5",
+          "source": "公視新聞",
           "published": "2026-12-17T08:00:00+00:00",
           "type": "文章",
           "description": ""
@@ -776,14 +784,6 @@
           "description": ""
         },
         {
-          "title": "回歸教評會 教育部指「校事會議」將退場 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85VTFoTlBKTFRTYlNtdEdRa3ptak9odG1CUlhPdTJMOXJkV2pubnhqT3czRXEycm5zRFZHWl9BbzhMRVVyVVlQWGV4bWI1aGFW0gFWQVVfeXFMTXBXSC12dzd3OXdSODAzNXp3U0NaSzFPRWlkY3BDZV9LQVBfRDBHSnllNlpOM01yVktKN09QTE1zVjY1UHEzX2pvbWx6c1NzaXJINl9UN0E?oc=5",
-          "source": "UDN",
-          "published": "2026-12-15T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
           "title": "國防部說明116年國軍教育召集訓練政策 共同維護國家整體安全 - 軍事新聞通訊社",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXpqbnE2d1NiU1BzUFpRRUUtSWVsMFJPdkhPb2hocHNDenNlcGpUZUdmV01qalpDb2s1UnlLeE5xSzhmOVhycWl1T0xscHR4UTVDX0xURG42dWpHbDN4ZzZJZHVuYlRTSS1aNE5VQl9IamFXaDc5bkd0WDF6dzNwRFVlc21nNWc?oc=5",
           "source": "軍事新聞通訊社",
@@ -792,16 +792,16 @@
           "description": ""
         },
         {
-          "title": "教育有活路：留下有方法 × 離開有準備 × 人生有選擇 - 翻轉教育",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yOVoyTHRSLWhwdDA3a3YxZFRrWnNUVEY1MjVib2RSdDk1WUx3NTMtaGR5ejJfaEpKRUhlQ3FRV1I0d1ZiTHRGQ2VUVjRUR00xZi14eA?oc=5",
-          "source": "翻轉教育",
-          "published": "2026-12-14T21:46:33+00:00",
+          "title": "回歸教評會 教育部指「校事會議」將退場 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85VTFoTlBKTFRTYlNtdEdRa3ptak9odG1CUlhPdTJMOXJkV2pubnhqT3czRXEycm5zRFZHWl9BbzhMRVVyVVlQWGV4bWI1aGFW0gFWQVVfeXFMTXBXSC12dzd3OXdSODAzNXp3U0NaSzFPRWlkY3BDZV9LQVBfRDBHSnllNlpOM01yVktKN09QTE1zVjY1UHEzX2pvbWx6c1NzaXJINl9UN0E?oc=5",
+          "source": "UDN",
+          "published": "2026-12-15T08:00:00+00:00",
           "type": "文章",
           "description": ""
         }
       ],
-      "updated": "2026-12-28T20:50:58.150147+00:00",
-      "checkedAt": "2026-12-28T20:50:58.150147+00:00",
+      "updated": "2026-12-29T07:15:27.721055+00:00",
+      "checkedAt": "2026-12-29T07:15:27.721055+00:00",
       "keys": [
         "台北教育",
         "國中缺師率",
@@ -833,14 +833,6 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yVjZwdkhhTzVzTzJ4c0RnazU1V3Nsdm9oV2hlTWplN0t4M29hOW9DUTFjbzIzbzhwY1J3MHdyTlp1NXJaZVluRnlXQkxQcFQ1WEVjU0FETzQ?oc=5",
           "source": "梅花新聞網",
           "published": "2026-12-12T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "快評： 兩岸議題無法迴避終須務實面對 - 台灣中評網",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByU1lJRjlaZHFNTEw4ODJEb0J3YXl0a2doaUxmc1BxSXVlWHN5UkdfbGRLVjE5ci1lbmw1Snh0NjVyeEU4bVVxejdLby1tbEdjZzNKRy1MdTBpQmhEYTB0NjdFRVhOQ1dIUWloaG0xckU4RjhFZjUwc0JvdHFlQnM?oc=5",
-          "source": "台灣中評網",
-          "published": "2026-12-02T08:00:00+00:00",
           "type": "文章",
           "description": ""
         },
@@ -896,7 +888,7 @@
           "title": "圖解》台灣人反對「和平統一」？陸委會公布最新兩岸議題民調，92%民眾驚人表態曝光| 楊騰凱 | 新聞 - 風傳媒",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3cHZfcDhLa1FiMndCNGVNb2czblJiWDAwcGRNN3ZnNG1aSVNaX2JkZGdYNURMcjE1SmlEblBweGJMaE9OX0dMSkdMOU5jUQ?oc=5",
           "source": "風傳媒",
-          "published": "2026-10-28T07:00:00+00:00",
+          "published": "2026-10-22T07:00:00+00:00",
           "type": "文章",
           "description": ""
         },
@@ -909,8 +901,8 @@
           "description": ""
         }
       ],
-      "updated": "2026-12-28T20:50:58.150147+00:00",
-      "checkedAt": "2026-12-28T20:50:58.150147+00:00",
+      "updated": "2026-12-29T07:15:27.721055+00:00",
+      "checkedAt": "2026-12-29T07:15:27.721055+00:00",
       "keys": [
         "兩岸議題"
       ],
