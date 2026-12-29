@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:15:27.721055+00:00",
+  "updated": "2026-12-29T18:05:48.179840+00:00",
   "topics": [
     {
       "id": "civic-songshan-airport",
@@ -416,14 +416,6 @@
     "civic-songshan-airport": {
       "items": [
         {
-          "title": "蔣萬安提遷移松機 交通部：需就國家角度整體評估 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXBOREdaMzkxSzl6TEZWMWZYQ19sZWNBWXVXSXBtVFNWMVl1Wk9sQmhkR0c5c1JfUC1YYWxBa3FfdU11NVJRM09Fd1JpRHM0c3c0WjZfU2YzZUZXTWEwWllpSC1vYkRQOHdVZHM4STItN1FHTDdlV3UweGhkenh1R9IBX0FVX3lxTE5VeEtGTzVuT3paejlLNnBjZ0txQUhTNlE4REJXR0dTWFkyVVVzelZDaXpVbWVsdkMtYnd5RTBTTGpaS09XYV96azVDZWhabXhQZGI2UmhGdXZJV0pIbG80?oc=5",
-          "source": "經濟日報",
-          "published": "2026-12-25T19:52:11+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
           "title": "去松山機場不知道虧大了！「15項免費隱藏服務」很多人不知道，免費Wi-Fi充電/ 圖書館一次看 - 風傳媒",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vUkRiN21lMEZjeElNNGdzdVp4akN6dmJPNjYzMko5Z2YyX0pDSTZpdG1ISXNFcGI3SnppNnd0M2FFQmlQcTluU0RuMjdjdU9x?oc=5",
           "source": "風傳媒",
@@ -496,17 +488,17 @@
           "description": ""
         },
         {
-          "title": "將續推松山機場遷移 打造台北AI園區？ 蔣萬安回應了 - 東森電視",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44Tmdmak9hSE9TWGl0LV9ZMTN0RjZscTJsbmE3Zm52a2dHb3ppdHR0S3dLZTFRZ1dSa1B3QXp1VnRCVTBLVUlaVlNYM3dlNThxN29iOTZoSkZidw?oc=5",
-          "source": "東森電視",
+          "title": "連任後續推松機遷建 蔣萬安喊話中央拋開黨派：為何不做？ - 自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FenQ5U1A2VXFFMTkydDlhZ1RnclVuMFlBcmNQV1RxR0ZhT01DWWlsZ0k3eGowSnc3WTlDa1ByYzR5OG9MN19IanZuZlI3SEhJVWNRd1lRZGFwUHRINnNVUVBsUjZnWktGV3fSAW9BVV95cUxPc0tmaE45MVZvZlhSY0FNTkxNcTYzYWQxR3dlUURIOEdPcWVkSExPUVdjb3p6QzBaNm83emdJOVU4QW9RcVI0S3JQVDdYRGZ6OEVSQXNxb003UWN1cHpFYk80c1k1WGFSUDFPTXhDV1U?oc=5",
+          "source": "自由時報",
           "published": "2026-11-30T08:00:00+00:00",
           "type": "文章",
           "description": ""
         },
         {
-          "title": "連任後續推松機遷建 蔣萬安喊話中央拋開黨派：為何不做？ - 自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FenQ5U1A2VXFFMTkydDlhZ1RnclVuMFlBcmNQV1RxR0ZhT01DWWlsZ0k3eGowSnc3WTlDa1ByYzR5OG9MN19IanZuZlI3SEhJVWNRd1lRZGFwUHRINnNVUVBsUjZnWktGV3fSAW9BVV95cUxPc0tmaE45MVZvZlhSY0FNTkxNcTYzYWQxR3dlUURIOEdPcWVkSExPUVdjb3p6QzBaNm83emdJOVU4QW9RcVI0S3JQVDdYRGZ6OEVSQXNxb003UWN1cHpFYk80c1k1WGFSUDFPTXhDV1U?oc=5",
-          "source": "自由時報",
+          "title": "將續推松山機場遷移 打造台北AI園區？ 蔣萬安回應了 - 東森電視",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44Tmdmak9hSE9TWGl0LV9ZMTN0RjZscTJsbmE3Zm52a2dHb3ppdHR0S3dLZTFRZ1dSa1B3QXp1VnRCVTBLVUlaVlNYM3dlNThxN29iOTZoSkZidw?oc=5",
+          "source": "東森電視",
           "published": "2026-11-30T08:00:00+00:00",
           "type": "文章",
           "description": ""
@@ -534,10 +526,18 @@
           "published": "2026-11-30T08:00:00+00:00",
           "type": "文章",
           "description": ""
+        },
+        {
+          "title": "連任成功將推松機遷移？　蔣萬安：為何不做？我會和中央溝通 - ETtoday新聞雲",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WNjZiWkNLclJNbGd0Vk5tVHQ2TFo3NERTeHNqcm9wdElYQktYc0JhZ3RLaGY5bHhxdWoxZzhIRld4dkMyWG1Ld3hvVHd1N1VFUWZsNVh2SlR1UlEwbmfSAUtBVV95cUxNUHZBc09ndEQ0Nzc1alJvZTNFSjgzc3BPN3oxUkZQQk1EMmhxbzNXLWRUOU81RkdONHRBWnZsMU5LUFc0Tno1ck5MZTg?oc=5",
+          "source": "ETtoday新聞雲",
+          "published": "2026-11-30T08:00:00+00:00",
+          "type": "文章",
+          "description": ""
         }
       ],
-      "updated": "2026-12-29T07:15:27.721055+00:00",
-      "checkedAt": "2026-12-29T07:15:27.721055+00:00",
+      "updated": "2026-12-29T18:05:48.179840+00:00",
+      "checkedAt": "2026-12-29T18:05:48.179840+00:00",
       "keys": [
         "松山機場",
         "松機",
@@ -668,8 +668,8 @@
           "description": ""
         }
       ],
-      "updated": "2026-12-29T07:15:27.721055+00:00",
-      "checkedAt": "2026-12-29T07:15:27.721055+00:00",
+      "updated": "2026-12-29T18:05:48.179840+00:00",
+      "checkedAt": "2026-12-29T18:05:48.179840+00:00",
       "keys": [
         "臺北都市更新",
         "都市更新",
@@ -680,25 +680,17 @@
     "de668d5d-e7db-4828-a05c-37f8632400a4": {
       "items": [
         {
-          "title": "服務學習「愛校打掃」頻惹議 教育部要求大學必修0學分退場 - UDN",
+          "title": "服務學習「愛校打掃」頻惹議 教育部要求大學必修0學分退場 - udn",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xVDhwOE9uUllTWnJpRnM2UmZCZDVRTWFMV3p5dzNCVEJ4WWE3WlJ2WmktTXpSUXBlQkpJdk5TYXZkZ0JwZDJPbG9YVHVOYnB60gFWQVVfeXFMT1FqMVVvWDRKZ19Cczd4WlA0M0ItVGlSc2Q3ZzB3NENjTk9za2NkYkRfNVc3ckN5ZmR3dDdnZGZwcWxyRVZKRUhzYmh0TWFlSDZuVGxZSVE?oc=5",
-          "source": "UDN",
+          "source": "udn",
           "published": "2026-12-26T14:57:42+00:00",
           "type": "文章",
           "description": ""
         },
         {
-          "title": "從情緒教育走向師生共好！中市SEL成果發表 攜手9所種子學校打造幸福校園 - 臺中市政府全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IT01aalZfRjFFckE5Wkcxc2Y5UVJTaU5wb1ZpajR5YUgtRFpNNU9aamphVjc0S3A2LU81MmJRUTBXeTFWVjl6WVRmNFVKWE5hWGc?oc=5",
-          "source": "臺中市政府全球資訊網",
-          "published": "2026-12-24T04:06:15+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "國中長期代理教師2年增39% 教育部擬提前教甄、逐校列管師資缺額 - UDN",
+          "title": "國中長期代理教師2年增39% 教育部擬提前教甄、逐校列管師資缺額 - udn",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90bzhkYlVSNDBkYmQ0TUFtMmRCXzQyOEN5NHNhUEhUZ2w1alhwclprVmg1b0RJZTBvWE5uN0hVOVNxS1ljY3VsUzhFZzMtQVJB0gFWQVVfeXFMT1VoWTQ2Wlh4TzBWVlhDeVE4VkF5UzUzaEZGWVFQNldRYlBWMVhINzN1dEtXaFVQZlZ4aE1Td1ZOYktGWV9fTGMwdE1wY21KWjh0VDF5MlE?oc=5",
-          "source": "UDN",
+          "source": "udn",
           "published": "2026-12-23T02:27:30+00:00",
           "type": "文章",
           "description": ""
@@ -728,10 +720,26 @@
           "description": ""
         },
         {
+          "title": "教育部全球資訊網 - 教育部全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1acWdLMUhNMU4tYlRqNFVkREp4emRLWlpTWGRRVVQ5OXdQbHNPYUtqRjdnaEVVUlIyUUJsME9FNHpxbnpkNGVXelBQQlRlVVN6cjBDNTlsdTNRRGxZTnFxS1VoaldZUDh5bW5wZVZnTXRvQTZIZlNIVzZ5a0R4MEk?oc=5",
+          "source": "教育部全球資訊網",
+          "published": "2026-12-21T07:36:27+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "市府新聞稿-實驗教育，讓學生發聲！臺北市第三屆實驗教育研討會展現學習多元樣貌 - 臺北市政府全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmV3dm1Gc20yMVNWRVZ3ZGROV2FnUlh5NDV6X1Q4RW5hYWx1VzBGZE9CMzJlcTI1OXl2N3ZRTVBlcWhLSHpGNHJQaDJ5NVJVbnNadmktbXpQaVBuY3JjVFBRYkN3aDFrVGxNZzNnREllV25GdFVRbWxER2haYlBUUmFVZGVmV240THZ6VW1mTDJFRDZscHVSMk16cWFoamUx?oc=5",
           "source": "臺北市政府全球資訊網",
           "published": "2026-12-19T07:03:13+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
+          "title": "教育部全球資訊網 - 教育部全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR3Btbk84ZHVDR3ZfOHRHb1k1RGdwVnJjRDhwUXotQUlHQW5oWWlzSTFxcGpfcUJkQmNVY3dRSEk3ZW9maDJWQmxoVElPS1RTMVZpbm9lX2l3TFRZMXhkS0RWenBMWDdfVUEwSEs3MFByeDY4bUZjMnprdG04THM1UUkxRE0wbTB1U0daU0c1MS1tbVRkUVhXZ3EyYw?oc=5",
+          "source": "教育部全球資訊網",
+          "published": "2026-12-18T08:54:21+00:00",
           "type": "文章",
           "description": ""
         },
@@ -760,6 +768,14 @@
           "description": ""
         },
         {
+          "title": "教育部宣布推動校事會議退場 預計明年1月中公布施行 - 公視新聞",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9STGlaLVVQVDlFa0N3TDc0MUtGbXNMUnJ2OTl4NU1rSVZ6MG1VS01neV80RkIxZkpBUVJFd21WTzNoU3pKOVhuWVZNN01NSkE?oc=5",
+          "source": "公視新聞",
+          "published": "2026-12-17T08:00:00+00:00",
+          "type": "文章",
+          "description": ""
+        },
+        {
           "title": "校事會議擬退場 教育部開諮詢會討論配套 - 公視新聞",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CWm85Rk55THpHMEpROU05MU1GX0NKM0ZxVGhqeEZnMl9JMlRwbTJWdXNuLVdYQW1GOGF2TzUzQVV6bktiRVp0OGUtQ2FhTlE?oc=5",
           "source": "公視新聞",
@@ -768,9 +784,9 @@
           "description": ""
         },
         {
-          "title": "曾因16蹲爆紅 台南市教育局長由億載國小前校長林志政出任 - UDN",
+          "title": "曾因16蹲爆紅 台南市教育局長由億載國小前校長林志政出任 - udn",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hTnhvWGNLOFNLcXloRndnUFpUVGJCVVo5djUxUUpWVnVKTGpqUjQ5ZEtuTVhKZWx1d1NXRjlRSEl0U1FfZ0lGVjFLUVB4LVQ2bkxF0gFYQVVfeXFMTlNQVTRSSi1QM3RENUpLbm91TEpqczFXUE93Y2FKVWZaenpzQ0VYWlZBVTJvTzVFUmFkV1V6alY1VGVGWE5peXd4Y29iejFhaFBCQW5JVzlPYg?oc=5",
-          "source": "UDN",
+          "source": "udn",
           "published": "2026-12-16T08:00:00+00:00",
           "type": "文章",
           "description": ""
@@ -782,26 +798,10 @@
           "published": "2026-12-15T08:04:58+00:00",
           "type": "文章",
           "description": ""
-        },
-        {
-          "title": "國防部說明116年國軍教育召集訓練政策 共同維護國家整體安全 - 軍事新聞通訊社",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXpqbnE2d1NiU1BzUFpRRUUtSWVsMFJPdkhPb2hocHNDenNlcGpUZUdmV01qalpDb2s1UnlLeE5xSzhmOVhycWl1T0xscHR4UTVDX0xURG42dWpHbDN4ZzZJZHVuYlRTSS1aNE5VQl9IamFXaDc5bkd0WDF6dzNwRFVlc21nNWc?oc=5",
-          "source": "軍事新聞通訊社",
-          "published": "2026-12-15T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
-        },
-        {
-          "title": "回歸教評會 教育部指「校事會議」將退場 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85VTFoTlBKTFRTYlNtdEdRa3ptak9odG1CUlhPdTJMOXJkV2pubnhqT3czRXEycm5zRFZHWl9BbzhMRVVyVVlQWGV4bWI1aGFW0gFWQVVfeXFMTXBXSC12dzd3OXdSODAzNXp3U0NaSzFPRWlkY3BDZV9LQVBfRDBHSnllNlpOM01yVktKN09QTE1zVjY1UHEzX2pvbWx6c1NzaXJINl9UN0E?oc=5",
-          "source": "UDN",
-          "published": "2026-12-15T08:00:00+00:00",
-          "type": "文章",
-          "description": ""
         }
       ],
-      "updated": "2026-12-29T07:15:27.721055+00:00",
-      "checkedAt": "2026-12-29T07:15:27.721055+00:00",
+      "updated": "2026-12-29T18:05:48.179840+00:00",
+      "checkedAt": "2026-12-29T18:05:48.179840+00:00",
       "keys": [
         "台北教育",
         "國中缺師率",
@@ -840,7 +840,7 @@
           "title": "台學者點名國民黨 迴避兩岸議題恐失2028先機 兩岸關係臨攤牌年 - 堅料網",
           "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNcW5fUHZWYlY2MlM1S09SMzFYQzhMbjZObXdCeFk3Szk4bmZVLVpacjFNaFk1N3R5SElnalFsbU03bGlsM181VU9ONXNfc3YzbUZWTkgxNHh6bVYxNzU0NkFqbEdRMldoNmxLaUVjLU5ocy1hX21TUC1tTS1UZjVXMXZ2U08xVmU3cHEyVm03al9GSFJJQ0ptaGdhVU1raVhRWmNudDRCOWQ0QmhJbXlYVU15WlppdzZXQVI0bjNHb3dOZnJ3OXZOQU9EbmppNWpTSVJuVjJnMFYxc3g3b01WODE5Q05udU1VMkpOdDZ4ZVd4ZEhFbWctSVh1ZHJUMnd2Qzd3dTZVMXBMN3JhQVptNmJPdDc1Q19lVU1PWW5haDFWczRFRUMxZTlGZUlQbW9hS21fT094S3VlaGJ0S3ZRRjRTcld2Z0haRDJkd0lnZVV5MVZfczVTeGF6SlhLRzg1Z0hkV0p4WVRlcFBZYTh4NFQ1VFRGS2I0LWNvVnMyd1FyNDBVU1dfMGlNZGpMT0NfZ2U5TGxDN19LUXN4Qm9uRU5oRDVZaml3RER3Q1pWd2gtSU0?oc=5",
           "source": "堅料網",
-          "published": "2026-12-02T07:29:00+00:00",
+          "published": "2026-12-02T08:00:00+00:00",
           "type": "文章",
           "description": ""
         },
@@ -888,7 +888,7 @@
           "title": "圖解》台灣人反對「和平統一」？陸委會公布最新兩岸議題民調，92%民眾驚人表態曝光| 楊騰凱 | 新聞 - 風傳媒",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3cHZfcDhLa1FiMndCNGVNb2czblJiWDAwcGRNN3ZnNG1aSVNaX2JkZGdYNURMcjE1SmlEblBweGJMaE9OX0dMSkdMOU5jUQ?oc=5",
           "source": "風傳媒",
-          "published": "2026-10-22T07:00:00+00:00",
+          "published": "2026-10-28T07:00:00+00:00",
           "type": "文章",
           "description": ""
         },
@@ -901,8 +901,8 @@
           "description": ""
         }
       ],
-      "updated": "2026-12-29T07:15:27.721055+00:00",
-      "checkedAt": "2026-12-29T07:15:27.721055+00:00",
+      "updated": "2026-12-29T18:05:48.179840+00:00",
+      "checkedAt": "2026-12-29T18:05:48.179840+00:00",
       "keys": [
         "兩岸議題"
       ],
